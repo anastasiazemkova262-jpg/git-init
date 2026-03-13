@@ -6,3 +6,8 @@ obj/
 .vscode/
 .DS_Store
 Thumbs.db
+.idea/
+# Блокируем все enu файлы
+*.enu
+# Но important.enu разрешаем
+!important.enu
