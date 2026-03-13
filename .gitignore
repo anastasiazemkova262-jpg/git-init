@@ -11,3 +11,4 @@ Thumbs.db
 *.enu
 # Но important.enu разрешаем
 !important.enu
+temp.cache
